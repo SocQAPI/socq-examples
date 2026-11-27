@@ -6,6 +6,8 @@
 [![Check examples](https://github.com/SocQAPI/socq-examples/actions/workflows/check.yml/badge.svg)](https://github.com/SocQAPI/socq-examples/actions/workflows/check.yml)
 
 Backend-safe, copy-paste examples for collecting public social media data with
+
+> **Need a ready-made app?** [Open Social Listening](https://github.com/SocQAPI/open-social-listening) is a free, open-source social listening tool you host yourself, built on SocQ search endpoints. It tracks brand, competitor and topic mentions on Reddit, X, YouTube, TikTok, news and the web.
 SocQ. The examples cover the shared task workflow and the current Instagram,
 TikTok, YouTube, and Facebook endpoints.
 
